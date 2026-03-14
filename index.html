@@ -147,7 +147,15 @@
                     
                     // 写入数据
                     if (outputData.length > 0) {
-                        newSheet.getRange("A2").resize(outputData.length, 5).values = outputData;
+                        // 替换为这段兼容代码
+if (outputData.length > 0) {
+    const lastRow = 1 + outputData.length; // 表头占第1行，数据从第2行开始
+    const rangeAddress = `A2:E${lastRow}`; // 动态生成范围，例如 "A2:E100"
+    newSheet.getRange(rangeAddress).values = outputData;
+    
+    // 自动调整列宽 (这个通常兼容性较好)
+    newSheet.getRange("A:E").format.autofitColumns();
+}
                         // 自动调整列宽
                         newSheet.getRange("A:E").format.autofitColumns();
                     }

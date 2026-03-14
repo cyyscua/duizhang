@@ -183,6 +183,11 @@ if (outputData.length > 0) {
                 if(!statusDiv.innerText.includes('错误')) {
                    // 保持成功状态一会儿，或者让用户手动重置，这里简单处理
                    // btn.disabled = false; // 如果想让它能反复点，去掉注释
+                   if (!statusDiv.className.includes('error')) {
+                     setTimeout(() => {
+                         btn.disabled = false;
+                         btn.innerText = "🔄 再次对账"; // 可选：改变按钮文字提示用户
+                     }, 500);
                 }
             }
         }

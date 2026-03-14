@@ -12,13 +12,13 @@
   <HighResolutionIconUrl DefaultValue="https://via.placeholder.com/64" />
   <SupportUrl DefaultValue="https://example.com/support" />
   <AppDomains>
-    <AppDomain>https://localhost</AppDomain>
+    <AppDomain>https://cyyscua.github.io/duizhang</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Workbook" />
   </Hosts>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://localhost:3000/index.html" />
+    <SourceLocation DefaultValue="https://cyyscua.github.io/duizhang/index.html" />
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 </OfficeApp>
